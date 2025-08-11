@@ -1,0 +1,89 @@
+header {
+    background-color: #ccc;
+    padding: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center; /* change from space-between */
+    gap: 1.5rem; /* space between nav, img, h1 */
+    position: relative;
+  }
+  
+  /* Navigation ul as flex row centered horizontally */
+  nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0; /* remove margin auto */
+    display: flex;
+    gap: 2rem;
+    justify-content: flex-end; /* align left */
+    flex-grow: 0; /* no grow */
+  }
+  
+  
+  /* Nav links */
+  nav a {
+    text-decoration: underline;
+    color: purple;
+    font-weight: 600;
+    font-size: 1.1rem;
+
+  }
+  
+  /* Header image on right, fixed width */
+  header img {
+    width: 120px;
+    height: auto;
+    order: 2;
+    align-self: flex-end;
+    /* push image as far right as possible */
+  }
+  
+  
+  /* Header h1 centered below nav (on small screens) or left aligned */
+  header h1 {
+    font-family: cursive;
+    color: navy;
+    font-size: 2.5rem;
+    font-weight: normal;
+    flex-basis: 100%; /* full width on new line */
+    text-align: center;
+    margin-top: 1rem;
+    order: 3;
+  }
+  
+  /* Main content area */
+  main {
+    background-color: yellow;
+    padding: 1rem;
+    margin-top: 1rem;
+    font-size: 1.1rem;
+    line-height: 1.5;
+  }
+  
+  /* Links inside main */
+  main a {
+    color: purple;
+    text-decoration: underline;
+    font-weight: bold;
+  }
+
+  main div{
+
+    display:flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: space-around;
+  }
+
+  main div img {
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+  }
+.skip-link {
+    display: inline-block;
+    margin: 1rem 0;
+    color: blue;
+    font-weight: bold;
+  }
